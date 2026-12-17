@@ -5,6 +5,8 @@ import {
   SegmentedControl, Skeleton, StatusPill, Text, type StatusState,
 } from '@/design-system/primitives';
 
+import { FEATURE_SCENES, FEATURE_SCENE_NAMES, G, MockupStage, VideoPlayerMock } from '@/landing/mockups';
+
 const docs = import.meta.glob('../design-system/docs/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
 const COLORS = [
@@ -104,6 +106,24 @@ export default function DesignSystemPage() {
           </div>
           <div className="mt-6 grid gap-3 sm:grid-cols-5">
             {(['outline', 'muted', 'soft', 'panel', 'elevated'] as const).map((t) => <Card key={t} tone={t} className="p-5"><Text tone="default">{t}</Text></Card>)}
+          </div>
+        </Block>
+
+        <Block title={`Mockups web3 (${FEATURE_SCENES.length + 1})`}>
+          <p className="mb-6 max-w-2xl text-muted">Cada cena dos FeatureRows isolada, no fundo da linha onde aparece (par = bg, ímpar = subtle). Design 500×474, zoom 1.2.</p>
+          <div className="grid gap-6 lg:grid-cols-2">
+            {FEATURE_SCENES.map((Scene, i) => (
+              <figure key={FEATURE_SCENE_NAMES[i]} id={`mock-${FEATURE_SCENE_NAMES[i]}`} className={`rounded-media p-6 ring-1 ring-line ${i % 2 === 0 ? 'bg-bg' : 'bg-bg-subtle'}`}>
+                <MockupStage zoom={G.scene.zoom} designW={G.scene.w} designH={G.scene.h} srLabel={FEATURE_SCENE_NAMES[i] ?? ""}>
+                  <Scene />
+                </MockupStage>
+                <figcaption className="mt-4 text-label text-muted"><code>{FEATURE_SCENE_NAMES[i]}</code> · FeatureRow {i + 1}</figcaption>
+              </figure>
+            ))}
+            <figure id="mock-VideoPlayerMock" className="rounded-media bg-bg p-6 ring-1 ring-line">
+              <VideoPlayerMock />
+              <figcaption className="mt-4 text-label text-muted"><code>VideoPlayerMock</code> · VideoCard</figcaption>
+            </figure>
           </div>
         </Block>
 

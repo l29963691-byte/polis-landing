@@ -10,4 +10,4 @@
 | Fazer | Destacar o único formulário da página. |
 | Evitar | Usar em vários blocos. |
 
-Fonte: `src/design-system/primitives/GradientBorderCard.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/GradientBorderCard.tsx`. Tokens: `src/styles/tokens.css`.

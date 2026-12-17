@@ -10,4 +10,4 @@
 | Fazer | ConnectWalletModal, MobileMenu. |
 | Evitar | Modal para conteúdo que cabe na página. |
 
-Fonte: `src/design-system/primitives/Dialog.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Dialog.tsx`. Tokens: `src/styles/tokens.css`.

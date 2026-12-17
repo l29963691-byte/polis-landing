@@ -10,4 +10,4 @@
 | Fazer | Fim do hero. |
 | Evitar | — |
 
-Fonte: `src/design-system/primitives/ScrollHint.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/ScrollHint.tsx`. Tokens: `src/styles/tokens.css`.

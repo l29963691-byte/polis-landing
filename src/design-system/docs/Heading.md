@@ -10,4 +10,4 @@
 | Fazer | Peso 500. |
 | Evitar | Bold. |
 
-Fonte: `src/design-system/primitives/Heading.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Heading.tsx`. Tokens: `src/styles/tokens.css`.

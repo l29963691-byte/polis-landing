@@ -60,6 +60,8 @@
 
   /* ---------- Raio [pro] ---------- */
   --radius-pill: 999px;
+  --radius-hair: 3px;            /* [pro] células de grade e checkbox nos mockups */
+  --radius-tile: 14px;           /* [pro] ícones de app/rede nos mockups */
   --radius-field: 12px;
   --radius-panel: 16px;
   --radius-media: 24px;

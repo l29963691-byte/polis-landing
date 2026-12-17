@@ -10,4 +10,4 @@
 | Fazer | Até 2 por título. |
 | Evitar | Ilustrações copiadas da referência. |
 
-Fonte: `src/design-system/primitives/InlineGlyph.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/InlineGlyph.tsx`. Tokens: `src/styles/tokens.css`.

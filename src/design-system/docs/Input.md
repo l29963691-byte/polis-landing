@@ -10,4 +10,4 @@
 | Fazer | Fundo field sem borda, 16px. |
 | Evitar | Borda visível; erro só por cor. |
 
-Fonte: `src/design-system/primitives/Input.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Input.tsx`. Tokens: `src/styles/tokens.css`.

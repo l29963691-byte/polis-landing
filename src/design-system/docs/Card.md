@@ -10,4 +10,4 @@
 | Fazer | Hairline em vez de sombra. |
 | Evitar | Sombra pesada fora de overlays. |
 
-Fonte: `src/design-system/primitives/Card.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Card.tsx`. Tokens: `src/styles/tokens.css`.

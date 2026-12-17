@@ -10,4 +10,4 @@
 | Fazer | Um assunto por bloco. |
 | Evitar | Títulos com reticências. |
 
-Fonte: `src/design-system/primitives/SectionHeader.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/SectionHeader.tsx`. Tokens: `src/styles/tokens.css`.

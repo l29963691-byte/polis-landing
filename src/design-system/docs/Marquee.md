@@ -10,4 +10,4 @@
 | Fazer | Públicos/logos. |
 | Evitar | Conteúdo essencial em movimento. |
 
-Fonte: `src/design-system/primitives/Marquee.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Marquee.tsx`. Tokens: `src/styles/tokens.css`.

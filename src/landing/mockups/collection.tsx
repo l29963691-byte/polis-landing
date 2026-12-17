@@ -6,25 +6,31 @@ import { ART, G } from './geometry';
 
 const box = (g: { w: number; h: number }) => ({ width: g.w, height: g.h });
 
-/** Glifo abstrato determinístico por índice (sem random). */
-function Glyph({ i }: { i: number }) {
-  const a = ART[i % 4]!;
-  const b = ART[(i + 2) % 4]!;
-  const shape = i % 4;
+/** Glifo de rede: forma da rampa sobre o tile (sem logos reais). `tone` define a cor do traço. */
+function Glyph({ i, shape, onDark }: { i: number; shape: number; onDark: boolean }) {
+  const a = onDark ? 'var(--color-surface)' : ART[i % 2 === 0 ? 0 : 1]!;
+  const b = onDark ? ART[2] : ART[(i + 2) % 4]!;
   return (
-    <svg viewBox="0 0 40 40" className="size-7">
-      {shape === 0 && <circle cx="20" cy="20" r="14" fill={a} />}
-      {shape === 1 && <rect x="7" y="7" width="26" height="26" rx="8" fill={a} transform="rotate(45 20 20)" />}
-      {shape === 2 && <path d="M20 5 35 33H5z" fill={a} />}
-      {shape === 3 && <path d="M8 20a12 12 0 0 1 24 0v12H8z" fill={a} />}
-      <circle cx="20" cy="20" r="5" fill={b} />
+    <svg viewBox="0 0 40 40" className="size-8" aria-hidden>
+      {shape === 0 && <><circle cx="20" cy="20" r="12" fill={a} /><circle cx="20" cy="20" r="5" fill={b} /></>}
+      {shape === 1 && <rect x="10" y="10" width="20" height="20" rx="6" fill={a} transform="rotate(45 20 20)" />}
+      {shape === 2 && <path d="M20 7l13 24H7z" fill={a} />}
+      {shape === 3 && <><path d="M9 26a11 11 0 0 1 22 0" stroke={a} strokeWidth="4.5" fill="none" strokeLinecap="round" /><circle cx="20" cy="26" r="3.5" fill={b} /></>}
+      {shape === 4 && <><rect x="8" y="12" width="10" height="16" rx="3" fill={a} /><rect x="22" y="8" width="10" height="20" rx="3" fill={b} /></>}
+      {shape === 5 && <path d="M10 20h20M20 10v20" stroke={a} strokeWidth="5" strokeLinecap="round" />}
     </svg>
   );
 }
 
-const TILE_BG = ['bg-surface', 'bg-action-soft', 'bg-ink', 'bg-surface', 'bg-viz-4', 'bg-action'] as const;
+/** Fundos dos tiles (ícones de app): só tokens da família. `true` = fundo escuro (glifo claro). */
+const TILE_BG: readonly [string, boolean][] = [
+  ['bg-surface', false], ['bg-action', true], ['bg-ink', true], ['bg-action-soft', false], ['bg-viz-4', false], ['bg-viz-2', true],
+];
 
-/** Grade 6×6 de redes; o anel externo fica desfocado e esmaecido (como a grade de apps da referência). */
+/**
+ * Grade 6×6 de redes no estilo grade de apps da referência:
+ * miolo 4×4 nítido; anel externo desfocado e esmaecido; cantos ainda mais.
+ */
 export function ChainGrid({ className }: { className?: string }) {
   const { w, h, tile, cols, rows } = G.chainGrid;
   const gapX = (w - tile * cols) / (cols - 1);
@@ -34,14 +40,20 @@ export function ChainGrid({ className }: { className?: string }) {
       {M.chains.map((c, i) => {
         const r = Math.floor(i / cols);
         const col = i % cols;
-        const outer = r === 0 || col === 0 || r === rows - 1 || col === cols - 1;
+        const edgeR = r === 0 || r === rows - 1;
+        const edgeC = col === 0 || col === cols - 1;
+        const [bg, dark] = TILE_BG[(r * 4 + col * 5) % TILE_BG.length]!;
         return (
           <span
             key={c}
-            className={cn('flex items-center justify-center rounded-panel shadow-sm', TILE_BG[(i * 7) % TILE_BG.length], outer && 'opacity-50 blur-sm')}
+            className={cn(
+              'flex items-center justify-center rounded-[var(--radius-tile)] shadow-sm ring-1 ring-line',
+              bg,
+              edgeR && edgeC ? 'opacity-40 blur-sm' : edgeR || edgeC ? 'opacity-60 blur-xs' : '',
+            )}
             style={{ width: tile, height: tile }}
           >
-            <Glyph i={i} />
+            <Glyph i={i} shape={(r * 5 + col * 7) % 6} onDark={dark} />
           </span>
         );
       })}

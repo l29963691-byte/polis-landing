@@ -10,4 +10,4 @@
 | Fazer | Eyebrow "Features", rótulos curtos (≤ 24). |
 | Evitar | Eyebrow em fonte mono. |
 
-Fonte: `src/design-system/primitives/Chip.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Chip.tsx`. Tokens: `src/styles/tokens.css`.

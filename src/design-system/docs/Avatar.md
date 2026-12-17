@@ -10,4 +10,4 @@
 | Fazer | Iniciais sobre tint. |
 | Evitar | Fotos/raster. |
 
-Fonte: `src/design-system/primitives/Avatar.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Avatar.tsx`. Tokens: `src/styles/tokens.css`.

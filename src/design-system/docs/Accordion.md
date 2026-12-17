@@ -10,4 +10,4 @@
 | Fazer | FAQ curto (≤ 6 itens). |
 | Evitar | Conteúdo essencial escondido por padrão. |
 
-Fonte: `src/design-system/primitives/Accordion.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Accordion.tsx`. Tokens: `src/styles/tokens.css`.

@@ -1,10 +1,10 @@
 import { ChevronRight, PenLine, ShieldCheck, ShieldHalf, Check } from 'lucide-react';
-import { Container, Heading, Reveal, Text } from '@/design-system/primitives';
+import { Container, Heading, ListRow, Reveal, Text } from '@/design-system/primitives';
 import { learn } from '../content/site';
 
 const ICONS = [PenLine, ShieldCheck, ShieldHalf, Check];
 
-/** Learn more Muse: título sticky à esquerda + link azul; 4 linhas (ícone · título · descrição · chevron) à direita. */
+/** Learn more Muse: título sticky à esquerda + link azul; 4 ListRow plain à direita. */
 export function Learn() {
   return (
     <section id="learn" aria-labelledby="learn-title" className="pt-24 lg:pt-[12rem]">
@@ -20,21 +20,11 @@ export function Learn() {
         </div>
         <Reveal delay={0.08}>
           <ul>
-            {learn.rows.map((r, i) => {
-              const Icon = ICONS[i] ?? Check;
-              return (
-                <li key={r.title.text} className="border-b border-line last:border-0">
-                  <a href="#learn" className="group flex items-start gap-4 py-10">
-                    <Icon aria-hidden className="mt-0.5 size-5 shrink-0 text-muted" />
-                    <span className="flex min-w-0 flex-1 flex-col gap-1">
-                      <span className="truncate text-body font-[var(--weight-title)] text-text" title={r.title.text}>{r.title.text}</span>
-                      <span className="line-clamp-2 text-cta text-muted">{r.desc.text}</span>
-                    </span>
-                    <ChevronRight aria-hidden className="size-5 shrink-0 self-center text-muted transition-transform duration-[var(--dur-fast)] group-hover:translate-x-0.5" />
-                  </a>
-                </li>
-              );
-            })}
+            {learn.rows.map((r, i) => (
+              <li key={r.title.text}>
+                <ListRow variant="plain" icon={ICONS[i] ?? Check} title={r.title.text} desc={r.desc.text} href="#learn" divider={i < learn.rows.length - 1} />
+              </li>
+            ))}
           </ul>
         </Reveal>
       </Container>

@@ -10,4 +10,4 @@
 | Fazer | Trocar visão sem trocar layout. |
 | Evitar | Mais de 4 itens. |
 
-Fonte: `src/design-system/primitives/SegmentedControl.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/SegmentedControl.tsx`. Tokens: `src/styles/tokens.css`.

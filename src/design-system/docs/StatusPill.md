@@ -10,4 +10,4 @@
 | Fazer | Estados do workflow e de transações nos mockups. |
 | Evitar | Inventar cor de erro (o tema não tem vermelho). |
 
-Fonte: `src/design-system/primitives/StatusPill.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/StatusPill.tsx`. Tokens: `src/styles/tokens.css`.

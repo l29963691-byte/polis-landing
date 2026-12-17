@@ -337,7 +337,9 @@ Vazio (antes da pauta): grade em skeleton + CTA "Carregar pauta" · Erro de ativ
 - Pastéis da Guidelines (sky, lavender, mint…) → `action-soft`, `viz-4`, `viz-3`, `field`, `gradient-panel`.
 - Toda copy em `src/landing/content/site.ts` (`CONTENT_MODE = 'lorem'`). Trocar a copy = editar só esse arquivo.
 - Todo texto de conteúdo usa `<Text limit="…">` ou `{ text, limit }`; `tests/unit/content-limits.test.ts` falha se exceder.
-- Geometria de mockups (px de design) só em `src/landing/mockups/geometry.ts`.
+- Geometria de mockups (px de design) só em `src/landing/mockups/geometry.ts` (`G.scenes`); textos das cenas só em `mock-data.ts` (`scenes`).
+- Galeria em `/design-system` → "Mockups web3": cada cena isolada (`#mock-<Nome>`). Conferir lá antes de mudar uma cena.
+- `tests/unit/docs-coverage.test.ts` falha se um primitive ou padrão da landing não tiver doc, se o doc fugir do formato ou se a `Fonte` não existir.
 
 ### 15.3 Regras de código
 - CSS global fica em `@layer base`; utilitárias Tailwind sempre vencem.

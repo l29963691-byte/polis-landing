@@ -110,3 +110,52 @@ export const walletOptions = ['Lorem Wallet', 'Ipsum Mobile', 'Dolor Hardware', 
 export const video = { duration: '2:14', current: '0:00' };
 
 export const avatars = ['LM', 'IP', 'DS', 'AC', 'EL', 'SD', 'TM', 'MV'];
+
+/* ---------- Cenas dos FeatureRows (web3, lorem curto) ---------- */
+export const scenes = {
+  cloud: {
+    status: 'Routing swap…',
+    agent: 'Gas just dropped on the L2 you track: 0.4 gwei. Bridge now?',
+    user: ['Yes, bridge 0.5', 'Then stake it'],
+    browser: { title: 'Browser', sub: 'Selecting route…', legend: ['Pools', 'Best route'], cta: 'Open browser' },
+  },
+  personal: {
+    status: 'Done',
+    agent: 'Filled out the airdrop claim from your inbox. It was due today.',
+    doc: { site: 'claim.lorem.xyz', title: 'Airdrop claim · Season 3', rows: ['Wallet', 'Amount'], file: 'Signed claim', fileType: 'PDF' },
+    user: 'Omg, forgot!',
+    composer: 'Send it',
+    back: { agent: 'The vault you liked is back above 5%.', user: ['Nice!', 'Deposit 200?'] },
+  },
+  control: {
+    status: 'Placing swap…',
+    agent: 'Found a better route for your swap. Fee is $1.20.',
+    approval: {
+      title: 'Agent wants to swap on dex.lorem.xyz',
+      pair: 'ETH → DOLOR',
+      quote: '1,640 DOLOR',
+      wallet: 'Wallet 0x7a1b…b2c3',
+      totalLabel: 'Estimated total',
+      total: '0.5 ETH',
+      allow: 'Allow',
+      deny: 'Deny',
+    },
+  },
+  trust: { title: 'Secure key vault', site: 'vault.lorem.xyz', email: 'you@lorem.xyz', enter: 'Enter', cancel: 'Cancel' },
+  goals: {
+    title: 'Goals',
+    items: [
+      { label: 'All goals', state: 'active' },
+      { label: 'Monthly DCA plan', state: 'open' },
+      { label: 'Gas budget', state: 'open' },
+      { label: 'Learn to stake', state: 'open' },
+      { label: 'Season 2 airdrop', state: 'done' },
+    ] as const,
+    ideasTitle: 'Ideas',
+    ideas: [
+      { title: 'I can rebalance your staking goal', desc: 'Move rewards to the best pool each week, within your limits.' },
+      { title: 'I can schedule swaps for low fees', desc: 'Fees drop on weekends. I wait for the window and ask before I send.' },
+      { title: 'I can claim rewards when they unlock', desc: 'I watch your positions and claim the moment rewards are free to move.' },
+    ],
+  },
+};

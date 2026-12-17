@@ -10,4 +10,4 @@
 | Fazer | Blocos principais. |
 | Evitar | Animar sem mudança de estado. |
 
-Fonte: `src/design-system/primitives/Reveal.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Reveal.tsx`. Tokens: `src/styles/tokens.css`.

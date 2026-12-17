@@ -10,4 +10,4 @@
 | Fazer | Ícone de card/lista. |
 | Evitar | Ícones externos. |
 
-Fonte: `src/design-system/primitives/IconTile.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/IconTile.tsx`. Tokens: `src/styles/tokens.css`.

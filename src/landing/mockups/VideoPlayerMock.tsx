@@ -14,9 +14,9 @@ export function VideoPlayerMock() {
         onClick={() => setPlaying((p) => !p)}
         aria-pressed={playing}
         aria-label={playing ? video.pause.text : video.play.text}
-        className="absolute left-1/2 top-1/2 flex size-18 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-pill bg-surface text-action shadow-float transition-transform duration-[var(--dur-base)] ease-emphasized hover:scale-105"
+        className="absolute left-1/2 top-1/2 flex size-18 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-pill bg-surface/90 text-text shadow-float backdrop-blur transition-transform duration-[var(--dur-base)] ease-emphasized hover:scale-105"
       >
-        {playing ? <Pause className="size-7 fill-action" /> : <Play className="ml-1 size-7 fill-action" />}
+        {playing ? <Pause className="size-7 fill-current" /> : <Play className="ml-1 size-7 fill-current" />}
       </button>
     </div>
   );

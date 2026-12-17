@@ -10,4 +10,4 @@
 | Fazer | Uma única primária por seção. |
 | Evitar | Botão preto como primário; mais de uma primária por bloco. |
 
-Fonte: `src/design-system/primitives/Button.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Button.tsx`. Tokens: `src/styles/tokens.css`.

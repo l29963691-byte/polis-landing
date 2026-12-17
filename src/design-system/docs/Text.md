@@ -10,4 +10,4 @@
 | Fazer | Todo texto de conteúdo. |
 | Evitar | String literal fora de content/site.ts. |
 
-Fonte: `src/design-system/primitives/Text.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Text.tsx`. Tokens: `src/styles/tokens.css`.

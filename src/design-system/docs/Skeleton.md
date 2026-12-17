@@ -10,4 +10,4 @@
 | Fazer | Carregamento de região. |
 | Evitar | Skeleton sem conteúdo previsto. |
 
-Fonte: `src/design-system/primitives/Skeleton.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Skeleton.tsx`. Tokens: `src/styles/tokens.css`.

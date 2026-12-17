@@ -10,4 +10,4 @@
 | Fazer | Alternar subtle para ritmo. |
 | Evitar | Fundo azul em área grande. |
 
-Fonte: `src/design-system/primitives/Section.tsx` (MockupStage em `src/landing/mockups/`). Tokens: `src/styles/tokens.css`.
+Fonte: `src/design-system/primitives/Section.tsx`. Tokens: `src/styles/tokens.css`.
