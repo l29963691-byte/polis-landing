@@ -1,0 +1,118 @@
+/* ============================================================
+   POLIS · tokens da família Muse — ÚNICA fonte de valores.
+   Nível de confiança: [obs] observado · [der] derivado · [pro] proposto
+   ============================================================ */
+:root {
+  /* ---------- Cor (Muse) ---------- */
+  --color-bg: #FCFCFC;                                   /* [obs] fundo principal */
+  --color-text: #111112;                                 /* [obs] texto primário */
+  --color-action: #005AC0;                               /* [obs] ação primária, seleção, foco */
+  --color-text-muted: rgba(0, 4, 9, 0.59);               /* [obs] texto secundário */
+  --color-field: #F0F0F0;                                /* [obs] input e superfícies neutras */
+  --color-bg-dark: #17171A;                              /* [obs] tema dark */
+  --color-on-action: #FCFCFC;                            /* [der] texto sobre azul */
+  --color-surface: #FFFFFF;                              /* [pro] cards e mockups sobre bg */
+  --color-action-soft: color-mix(in srgb, var(--color-action) 10%, var(--color-bg));   /* [der] */
+  --color-action-hover: color-mix(in srgb, var(--color-action) 88%, #000000);          /* [der] */
+  --color-action-pressed: color-mix(in srgb, var(--color-action) 76%, #000000);        /* [der] */
+  --color-field-hover: color-mix(in srgb, var(--color-text) 6%, var(--color-field));   /* [der] */
+  --color-border: color-mix(in srgb, var(--color-text) 10%, transparent);              /* [der] hairline */
+  --color-border-strong: color-mix(in srgb, var(--color-text) 20%, transparent);       /* [der] */
+  --color-bg-subtle: color-mix(in srgb, var(--color-field) 45%, var(--color-bg));      /* [der] seções alternadas */
+  --color-focus: var(--color-action);
+  --color-overlay: rgba(17, 17, 18, 0.4);                /* [der] scrim de modal */
+
+  /* ---------- Dataviz (rampa observada) ---------- */
+  --viz-1: #005AC0;
+  --viz-2: #4A8BDB;
+  --viz-3: #8DB6EC;
+  --viz-4: #C0D8F4;
+  --viz-ink: #111112;
+  --viz-gray: #7A7A80;
+
+  /* ---------- Gradientes e máscaras ---------- */
+  --gradient-panel: linear-gradient(180deg, var(--color-bg), color-mix(in srgb, var(--color-action) 14%, var(--color-bg)));  /* [der] */
+  --gradient-accent: linear-gradient(135deg, var(--viz-3) 0%, var(--viz-1) 50%, var(--viz-4) 100%);                          /* [der] borda do form */
+  --gradient-poster: linear-gradient(160deg, var(--viz-4) 0%, var(--color-action-soft) 55%, var(--viz-3) 100%);             /* [der] vídeo */
+  --mask-fade-x: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+  --mask-fade-bottom: linear-gradient(180deg, #000 60%, transparent 100%);
+  --mask-fade-top: linear-gradient(0deg, #000 60%, transparent 100%);
+  --mask-radial: radial-gradient(closest-side, #000 55%, transparent 100%);
+
+  /* ---------- Tipografia ---------- */
+  --font-sans: "Optimistic", "optimisticAI", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;  /* [obs] fallback system-ui */
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;   /* só endereços/hashes em mockups */
+  --font-display: clamp(2.5rem, 1.6rem + 3vw, 3.9028rem);  /* [obs] 62.445px computado, fluido */
+  --font-h3: clamp(2rem, 1.7rem + 1vw, 2.5rem);            /* [obs] 40px */
+  --font-title-md: 1.25rem;                                /* [pro] 20/28 */
+  --font-body-lg: 1.125rem;                                /* [pro] 18 */
+  --font-body: 1rem;                                       /* [obs] 16 */
+  --font-cta: 0.875rem;                                    /* [obs] 14 / 500 */
+  --font-label: 0.75rem;                                   /* [pro] 12/16 */
+  --lh-display: 1.08;
+  --lh-h3: 1.15;
+  --lh-title-md: 1.4;
+  --lh-body: 1.55;
+  --lh-label: 1.33;
+  --weight-title: 500;                                     /* [obs] nunca bold */
+  --weight-body: 400;
+
+  /* ---------- Raio [pro] ---------- */
+  --radius-pill: 999px;
+  --radius-field: 12px;
+  --radius-panel: 16px;
+  --radius-media: 24px;
+  --radius-xl: 32px;
+
+  /* ---------- Espaço [pro] ---------- */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px;
+  --gutter: var(--space-5);
+  --section-y: var(--space-9);
+  --gap-card: var(--space-4);
+  --gap-split: var(--space-8);
+  --container: 1200px;
+  --container-narrow: 720px;
+  --container-wide: 1360px;
+  --nav-h: 64px;
+
+  /* ---------- Elevação (só overlays e mockups flutuantes) [pro] ---------- */
+  --shadow-sm: 0 1px 2px rgba(17, 17, 18, 0.06);
+  --shadow-float: 0 8px 24px rgba(17, 17, 18, 0.08);
+  --shadow-overlay: 0 24px 64px rgba(17, 17, 18, 0.14);
+
+  /* ---------- Z-index ---------- */
+  --z-nav: 50; --z-sheet: 60; --z-modal: 70;
+
+  /* ---------- Motion [pro] ---------- */
+  --dur-fast: 150ms;
+  --dur-base: 300ms;
+  --dur-slow: 500ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-decel: cubic-bezier(0, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.3, 0, 0, 1.15);
+
+  /* ---------- Alvos ---------- */
+  --hit-min: 44px;
+  --control-h-sm: 36px;
+  --control-h-md: 48px;
+  --control-h-lg: 56px;
+}
+
+@media (max-width: 639px) { :root { --gutter: 20px; } }
+@media (max-width: 767px) { :root { --section-y: var(--space-8); --nav-h: 56px; } }
+@media (max-width: 1023px) { :root { --gap-split: var(--space-6); } }
+
+/* Tema dark (preparado) — [der], conferir contraste AA */
+[data-theme='dark'] {
+  --color-bg: #17171A;
+  --color-text: #FCFCFC;
+  --color-text-muted: rgba(252, 252, 252, 0.59);
+  --color-field: color-mix(in srgb, #FCFCFC 8%, #17171A);
+  --color-surface: color-mix(in srgb, #FCFCFC 4%, #17171A);
+  --viz-ink: #FCFCFC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0.01ms; --dur-base: 0.01ms; --dur-slow: 0.01ms; }
+}

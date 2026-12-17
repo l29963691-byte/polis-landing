@@ -1,0 +1,10 @@
+{
+  // Worker só de assets estáticos (build do Vite em dist/). SPA: rotas como /design-system caem no index.html.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "polis-landing",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

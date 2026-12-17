@@ -1,0 +1,106 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* Mapeia tokens → utilitárias Tailwind (bg-action, text-muted, rounded-panel…). */
+@theme inline {
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+
+  --color-bg: var(--color-bg);
+  --color-bg-subtle: var(--color-bg-subtle);
+  --color-surface: var(--color-surface);
+  --color-text: var(--color-text);
+  --color-muted: var(--color-text-muted);
+  --color-action: var(--color-action);
+  --color-action-soft: var(--color-action-soft);
+  --color-action-hover: var(--color-action-hover);
+  --color-action-pressed: var(--color-action-pressed);
+  --color-on-action: var(--color-on-action);
+  --color-field: var(--color-field);
+  --color-field-hover: var(--color-field-hover);
+  --color-line: var(--color-border);
+  --color-line-strong: var(--color-border-strong);
+  --color-viz-1: var(--viz-1);
+  --color-viz-2: var(--viz-2);
+  --color-viz-3: var(--viz-3);
+  --color-viz-4: var(--viz-4);
+  --color-ink: var(--viz-ink);
+  --color-gray: var(--viz-gray);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  --text-display: var(--font-display);
+  --text-display--line-height: var(--lh-display);
+  --text-h3: var(--font-h3);
+  --text-h3--line-height: var(--lh-h3);
+  --text-title: var(--font-title-md);
+  --text-title--line-height: var(--lh-title-md);
+  --text-body-lg: var(--font-body-lg);
+  --text-body-lg--line-height: var(--lh-body);
+  --text-body: var(--font-body);
+  --text-body--line-height: var(--lh-body);
+  --text-cta: var(--font-cta);
+  --text-cta--line-height: var(--lh-label);
+  --text-label: var(--font-label);
+  --text-label--line-height: var(--lh-label);
+
+  --radius-pill: var(--radius-pill);
+  --radius-field: var(--radius-field);
+  --radius-panel: var(--radius-panel);
+  --radius-media: var(--radius-media);
+  --radius-xl: var(--radius-xl);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-float: var(--shadow-float);
+  --shadow-overlay: var(--shadow-overlay);
+
+  --ease-standard: var(--ease-standard);
+  --ease-decel: var(--ease-decel);
+  --ease-emphasized: var(--ease-emphasized);
+}
+
+/* Base em @layer base: utilitárias Tailwind (truncate, inline-block…) vencem. */
+@layer base {
+/* ---------- Regras globais de overflow (Guidelines §4.1) ---------- */
+html, body { overflow-x: clip; }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+img, svg, video { max-width: 100%; display: block; }
+h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; hyphens: manual; font-weight: var(--weight-title); }
+p { text-wrap: pretty; overflow-wrap: break-word; }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + var(--space-4)); }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  font-weight: var(--weight-body);
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+.mockup-root { overflow: hidden; contain: layout paint; isolation: isolate; }
+.mask-fade-bottom { mask-image: var(--mask-fade-bottom); -webkit-mask-image: var(--mask-fade-bottom); }
+.mask-fade-top { mask-image: var(--mask-fade-top); -webkit-mask-image: var(--mask-fade-top); }
+.mask-fade-x { mask-image: var(--mask-fade-x); -webkit-mask-image: var(--mask-fade-x); }
+.mask-radial { mask-image: var(--mask-radial); -webkit-mask-image: var(--mask-radial); }
+.bg-gradient-panel { background: var(--gradient-panel); }
+.bg-gradient-poster { background: var(--gradient-poster); }
+.hatch-dots { background-image: radial-gradient(var(--viz-3) 1px, transparent 1.2px); background-size: 6px 6px; }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes float-y { 0%, 100% { transform: translateY(-6px); } 50% { transform: translateY(6px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes typing { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+@keyframes shimmer { from { background-position: -200% 0; } to { background-position: 200% 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
