@@ -11,16 +11,19 @@ export interface MockupStageProps {
   /** Altura visível (px de design) quando o mockup é cortado. */
   visibleH?: number;
   srLabel: string;
+  /** Ampliação máxima (>1 amplia o mockup vetorial quando há espaço). Padrão 1. */
+  zoom?: number;
   className?: string;
   children: ReactNode;
 }
 
 /**
- * Renderiza um mockup em coordenadas de design e escala para caber (scale = min(1, w/designW)).
+ * Renderiza um mockup em coordenadas de design e escala para caber (scale = zoom · min(1, w/(designW·zoom))).
  * Sempre aria-hidden + resumo sr-only; não interativo; overflow:hidden; contain: layout paint.
  */
-export function MockupStage({ designW, designH, crop = 'none', align = 'center', visibleH, srLabel, className, children }: MockupStageProps) {
-  const { ref, scale } = useFitScale<HTMLDivElement>(designW);
+export function MockupStage({ designW, designH, crop = 'none', align = 'center', visibleH, srLabel, zoom = 1, className, children }: MockupStageProps) {
+  const { ref, scale: fit } = useFitScale<HTMLDivElement>(designW * zoom);
+  const scale = fit * zoom;
   const h = (visibleH ?? designH) * scale;
   const left = align === 'center' ? '50%' : align === 'start' ? '0' : '100%';
   const tx = align === 'center' ? '-50%' : align === 'start' ? '0' : '-100%';

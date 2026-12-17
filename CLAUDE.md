@@ -329,7 +329,9 @@ Vazio (antes da pauta): grade em skeleton + CTA "Carregar pauta" · Erro de ativ
 | 2 | Workflow (schema zod, máquina XState, derive) + Workspace POLIS (dashboard) | próxima |
 
 ### 15.2 Landing (`docs/specs/POLISWEB_GUIDELINES.md`)
-- Estrutura, seções S01–S14, limites de texto (§4) e mockups (§6) seguem a Guidelines.
+- **Layout = página de referência Muse** (ordem, fundos, alturas): Navbar · Hero (1284px @1440) · Showcase (subtle) · 6 FeatureRows (748px, fundo e lado alternados) · Vídeo · Learn more (4 linhas) · CTA final · Footer em 1 linha. Medidas em tokens `--hero-min-h`, `--feature-row-h`, `--container-site/media`.
+- Limites de texto (§4) e mockups web3 (§6) seguem a Guidelines. Mockups não mudam para o domínio POLIS.
+- Sem marca, mascote, foto ou logos de terceiros da referência: só a estrutura é copiada.
 - **Tokens seguem a família Muse (§4 deste arquivo)**, não os tokens da Guidelines. Onde divergem, Muse vence.
 - Sem verde/vermelho/laranja: delta positivo = azul + seta ↑; negativo = tinta + seta ↓; `Failed` = `erro` (§4.3).
 - Pastéis da Guidelines (sky, lavender, mint…) → `action-soft`, `viz-4`, `viz-3`, `field`, `gradient-panel`.

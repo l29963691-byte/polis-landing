@@ -100,15 +100,14 @@ export function KeyVaultCard({ className }: { className?: string }) {
     <div className={cn('flex flex-col gap-3 rounded-media border border-line bg-surface p-5 shadow-overlay', className)} style={box(G.vault)}>
       <span className="flex size-10 items-center justify-center self-center rounded-field bg-action-soft text-action"><ShieldCheck className="size-5" /></span>
       <p className="text-center text-cta font-[var(--weight-title)]">{v.title}</p>
-      {v.fields.map((f) => (
-        <div key={f}>
-          <p className="mb-1 text-label text-muted">{f}</p>
-          <div className="flex h-9 items-center rounded-pill bg-field px-4 font-mono text-cta tracking-[0.2em] text-muted">••••••••</div>
+      {v.fields.map((f, i) => (
+        <div key={f} aria-label={f} className="flex h-9 items-center rounded-pill bg-field px-4 text-cta text-muted">
+          {i === v.fields.length - 1 ? <span className="font-mono tracking-[0.2em]">••••••••••</span> : <span className="truncate">{f}</span>}
         </div>
       ))}
-      <div className="mt-auto grid grid-cols-2 gap-2">
-        <span className="flex h-9 items-center justify-center rounded-pill bg-field text-cta font-[var(--weight-title)]">{v.cancel}</span>
+      <div className="mt-auto flex flex-col items-stretch gap-1">
         <span className="flex h-9 items-center justify-center rounded-pill bg-action text-cta font-[var(--weight-title)] text-on-action">{v.enter}</span>
+        <span className="flex h-8 items-center justify-center text-label font-[var(--weight-title)]">{v.cancel}</span>
       </div>
     </div>
   );

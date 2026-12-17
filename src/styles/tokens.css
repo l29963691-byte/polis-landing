@@ -18,7 +18,7 @@
   --color-field-hover: color-mix(in srgb, var(--color-text) 6%, var(--color-field));   /* [der] */
   --color-border: color-mix(in srgb, var(--color-text) 10%, transparent);              /* [der] hairline */
   --color-border-strong: color-mix(in srgb, var(--color-text) 20%, transparent);       /* [der] */
-  --color-bg-subtle: color-mix(in srgb, var(--color-field) 45%, var(--color-bg));      /* [der] seções alternadas */
+  --color-bg-subtle: color-mix(in srgb, var(--color-field) 60%, var(--color-bg));      /* [der] seções alternadas */
   --color-focus: var(--color-action);
   --color-overlay: rgba(17, 17, 18, 0.4);                /* [der] scrim de modal */
 
@@ -31,6 +31,7 @@
   --viz-gray: #7A7A80;
 
   /* ---------- Gradientes e máscaras ---------- */
+  --gradient-showcase: radial-gradient(60% 70% at 95% 105%, color-mix(in srgb, var(--viz-3) 75%, var(--color-bg)) 0%, transparent 100%), linear-gradient(180deg, var(--color-bg) 30%, color-mix(in srgb, var(--viz-4) 70%, var(--color-bg)) 100%);  /* [der] painel do showcase: branco → azul-céu no canto inferior */
   --gradient-panel: linear-gradient(180deg, var(--color-bg), color-mix(in srgb, var(--color-action) 14%, var(--color-bg)));  /* [der] */
   --gradient-accent: linear-gradient(135deg, var(--viz-3) 0%, var(--viz-1) 50%, var(--viz-4) 100%);                          /* [der] borda do form */
   --gradient-poster: linear-gradient(160deg, var(--viz-4) 0%, var(--color-action-soft) 55%, var(--viz-3) 100%);             /* [der] vídeo */
@@ -74,7 +75,14 @@
   --container: 1200px;
   --container-narrow: 720px;
   --container-wide: 1360px;
-  --nav-h: 64px;
+  --container-site: 1440px;      /* [obs] largura de referência da página Muse */
+  --container-media: 1074px;     /* [obs] painel do showcase e card de vídeo */
+  --nav-h: 72px;                 /* [obs] */
+  --hero-min-h: 75.75rem;        /* [obs] 1284px de hero − nav (72), em 1440 */
+  --feature-row-h: 46.75rem;     /* [obs] 748px por FeatureRow, em 1440 */
+  --feature-mock-h: 35.5rem;     /* [obs] 568px de cena por FeatureRow */
+  --showcase-panel-h: 37.875rem; /* [obs] 606px */
+  --hero-field-w: 28.75rem;      /* [obs] 460px: campo e botão do hero */
 
   /* ---------- Elevação (só overlays e mockups flutuantes) [pro] ---------- */
   --shadow-sm: 0 1px 2px rgba(17, 17, 18, 0.06);
@@ -101,6 +109,7 @@
 
 @media (max-width: 639px) { :root { --gutter: 20px; } }
 @media (max-width: 767px) { :root { --section-y: var(--space-8); --nav-h: 56px; } }
+@media (min-width: 1024px) { :root { --gutter: var(--space-8); } }
 @media (max-width: 1023px) { :root { --gap-split: var(--space-6); } }
 
 /* Tema dark (preparado) — [der], conferir contraste AA */

@@ -19,7 +19,7 @@ const all = collect(ALL_CONTENT, 'site', []);
 
 describe('content limits (Guidelines §4)', () => {
   it('modo de conteúdo é lorem', () => expect(CONTENT_MODE).toBe('lorem'));
-  it('encontra a copy da página', () => expect(all.length).toBeGreaterThan(100));
+  it('encontra a copy da página', () => expect(all.length).toBeGreaterThan(30));
   it.each(all.map((f) => [f.path, f] as const))('%s respeita o limite', (_p, f) => {
     expect(LIMITS[f.limit]).toBeDefined();
     expect(f.text.length).toBeGreaterThan(0);

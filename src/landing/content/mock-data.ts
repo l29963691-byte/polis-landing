@@ -39,7 +39,7 @@ export const txApproval = {
   deny: 'Deny',
 };
 
-export const vault = { title: 'Secure key vault', fields: ['Vault name', 'Recovery hint', 'Access key'], enter: 'Enter', cancel: 'Cancel' };
+export const vault = { title: 'Secure key vault', fields: ['vault.lorem.xyz', 'you@lorem.xyz', 'Access key'], enter: 'Enter', cancel: 'Cancel' };
 
 export const goals = [
   { label: 'Staking goal', active: true, done: false },
@@ -77,7 +77,7 @@ export const trending = {
 export const report = { title: 'REPORT', total: '$12,480.00' };
 
 /** 24 tiles de rede (glifos abstratos). */
-export const chains = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X'];
+export const chains = Array.from({ length: 36 }, (_, i) => `chain-${i + 1}`);
 
 export const assets = {
   personal: { name: 'Lorem Genesis No.42', price: '0.42 ETH', collection: 'Ipsum Club' },

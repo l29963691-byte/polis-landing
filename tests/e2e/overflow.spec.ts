@@ -32,7 +32,7 @@ for (const width of WIDTHS) {
     });
     expect(overflowing).toEqual([]);
     expect(external).toEqual([]);
-    expect(await page.locator('main > section, main > div > section').count()).toBeGreaterThanOrEqual(12);
+    expect(await page.locator('main > section, main > div > section').count()).toBe(11);
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({ path: `screenshots/landing-${width}.png`, fullPage: true });
   });

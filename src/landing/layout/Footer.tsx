@@ -2,37 +2,24 @@ import { Container } from '@/design-system/primitives';
 import { footer } from '../content/site';
 import { Logo } from './Logo';
 
-/** S14 — linha mínima, links muted. */
+/** Footer Muse: uma linha — © à esquerda, links legais ao centro, "from <marca>" à direita. */
 export function Footer() {
   return (
-    <footer className="border-t border-line py-12">
-      <Container className="flex flex-col gap-10">
-        <div className="flex flex-col gap-10 lg:flex-row lg:justify-between">
-          <div className="flex max-w-xs flex-col gap-3">
-            <Logo />
-            <p className="line-clamp-2 text-cta text-muted">{footer.tagline.text}</p>
-          </div>
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
-            {footer.columns.map((col) => (
-              <nav key={col.title.text} aria-label={col.title.text}>
-                <h2 className="mb-3 text-cta text-text">{col.title.text}</h2>
-                <ul className="flex flex-col gap-1">
-                  {col.links.map((l) => (
-                    <li key={l.label.text}>
-                      <a href={l.href} className="block max-w-full truncate py-1.5 text-cta text-muted transition-colors hover:text-text" title={l.label.text}>
-                        {l.label.text}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
+    <footer className="py-8">
+      <Container size="site" className="flex flex-col items-center gap-4 text-label text-muted md:grid md:grid-cols-3 md:gap-6">
+        <span className="md:justify-self-start">{footer.copyright.text}</span>
+        <nav aria-label="Legal" className="md:justify-self-center">
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            {footer.links.map((l) => (
+              <li key={l.label.text}>
+                <a href={l.href} className="inline-flex min-h-[var(--hit-min)] items-center truncate transition-colors hover:text-text">{l.label.text}</a>
+              </li>
             ))}
-          </div>
-        </div>
-        <div className="flex flex-col justify-between gap-2 border-t border-line pt-6 text-cta text-muted sm:flex-row">
-          <span>{footer.copyright.text}</span>
-          <span>{footer.from.text}</span>
-        </div>
+          </ul>
+        </nav>
+        <span className="inline-flex items-center gap-2 md:justify-self-end">
+          {footer.from.text} <Logo size="xs" />
+        </span>
       </Container>
     </footer>
   );

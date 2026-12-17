@@ -92,6 +92,7 @@ body {
 .mask-fade-x { mask-image: var(--mask-fade-x); -webkit-mask-image: var(--mask-fade-x); }
 .mask-radial { mask-image: var(--mask-radial); -webkit-mask-image: var(--mask-radial); }
 .bg-gradient-panel { background: var(--gradient-panel); }
+.bg-gradient-showcase { background: var(--gradient-showcase); }
 .bg-gradient-poster { background: var(--gradient-poster); }
 .hatch-dots { background-image: radial-gradient(var(--viz-3) 1px, transparent 1.2px); background-size: 6px 6px; }
 

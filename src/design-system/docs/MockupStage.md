@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Props / variantes | designW, designH, visibleH, crop: none · bottom · top · edge, align, srLabel |
+| Props / variantes | designW, designH, visibleH, crop: none · bottom · top · edge, align, srLabel, zoom (ampliação máxima; padrão 1) |
 | Estados | escala = min(1, w/designW) |
 | A11y | aria-hidden + resumo sr-only; pointer-events none. |
 | Fazer | Todo mockup. |

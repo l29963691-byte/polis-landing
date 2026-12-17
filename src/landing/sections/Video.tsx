@@ -1,18 +1,17 @@
-import { Container, Reveal, Section, SectionHeader, Text } from '@/design-system/primitives';
+import { Container, Reveal, SectionHeader } from '@/design-system/primitives';
 import { video } from '../content/site';
 import { VideoPlayerMock } from '../mockups';
 
-/** S10 — VideoCard Muse: mídia com play central. */
+/** VideoCard Muse: título centralizado + mídia 16:9 com play central. */
 export function Video() {
   return (
-    <Section id="video" labelledBy="video-title">
-      <Container>
+    <section id="video" aria-labelledby="video-title" className="pt-[7.25rem]">
+      <Container size="media">
         <Reveal><SectionHeader id="video-title" title={video.title.text} subtitle={video.sub.text} /></Reveal>
-        <Reveal delay={0.08} className="mx-auto mt-12 max-w-240">
+        <Reveal delay={0.08} className="mt-10">
           <VideoPlayerMock />
-          <Text variant="body-sm" limit="videoCaption" className="mt-4 text-center">{video.caption.text}</Text>
         </Reveal>
       </Container>
-    </Section>
+    </section>
   );
 }

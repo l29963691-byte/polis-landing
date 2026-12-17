@@ -22,16 +22,29 @@ function Glyph({ i }: { i: number }) {
   );
 }
 
+const TILE_BG = ['bg-surface', 'bg-action-soft', 'bg-ink', 'bg-surface', 'bg-viz-4', 'bg-action'] as const;
+
+/** Grade 6×6 de redes; o anel externo fica desfocado e esmaecido (como a grade de apps da referência). */
 export function ChainGrid({ className }: { className?: string }) {
-  const { w, h, tile, cols } = G.chainGrid;
-  const gap = (w - tile * cols) / (cols - 1);
+  const { w, h, tile, cols, rows } = G.chainGrid;
+  const gapX = (w - tile * cols) / (cols - 1);
+  const gapY = (h - tile * rows) / (rows - 1);
   return (
-    <div className={cn('mask-radial grid', className)} style={{ width: w, height: h, gridTemplateColumns: `repeat(${cols}, ${tile}px)`, gap: `${(h - tile * 4) / 3}px ${gap}px` }}>
-      {M.chains.map((c, i) => (
-        <span key={c} className={cn('flex items-center justify-center rounded-panel border border-line', i % 3 === 0 ? 'bg-action-soft' : 'bg-surface')} style={{ width: tile, height: tile }}>
-          <Glyph i={i} />
-        </span>
-      ))}
+    <div className={cn('grid', className)} style={{ width: w, height: h, gridTemplateColumns: `repeat(${cols}, ${tile}px)`, gap: `${gapY}px ${gapX}px` }}>
+      {M.chains.map((c, i) => {
+        const r = Math.floor(i / cols);
+        const col = i % cols;
+        const outer = r === 0 || col === 0 || r === rows - 1 || col === cols - 1;
+        return (
+          <span
+            key={c}
+            className={cn('flex items-center justify-center rounded-panel shadow-sm', TILE_BG[(i * 7) % TILE_BG.length], outer && 'opacity-50 blur-sm')}
+            style={{ width: tile, height: tile }}
+          >
+            <Glyph i={i} />
+          </span>
+        );
+      })}
     </div>
   );
 }
