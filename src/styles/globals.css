@@ -48,6 +48,8 @@
   --text-label--line-height: var(--lh-label);
 
   --radius-pill: var(--radius-pill);
+  --radius-hair: var(--radius-hair);
+  --radius-tile: var(--radius-tile);
   --radius-field: var(--radius-field);
   --radius-panel: var(--radius-panel);
   --radius-media: var(--radius-media);

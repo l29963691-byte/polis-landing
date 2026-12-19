@@ -14,9 +14,23 @@ const LANDING = {
   MockupStage: 'mockups/MockupStage.tsx', ScreenCard: 'mockups/scenes.tsx', FeatureScenes: 'mockups/scenes.tsx', ChainGrid: 'mockups/collection.tsx',
 } as const;
 
+/** Componentes do Workspace (entrega 2): nome do doc → arquivo-fonte em src/. */
+const WORKSPACE = {
+  PipelineStepper: 'workspace/PipelineStepper.tsx', WorkspaceHeader: 'workspace/WorkspaceHeader.tsx', TechniqueHeader: 'workspace/TechniqueHeader.tsx',
+  RegionGrid: 'workspace/RegionGrid.tsx', Region: 'workspace/Region.tsx', WorkspaceFooter: 'workspace/WorkspaceFooter.tsx', WorkflowError: 'workspace/WorkflowError.tsx',
+  DocumentPanel: 'document/DocumentPanel.tsx', SourceSpan: 'document/SourceSpan.tsx', DeliverablesList: 'deliverables/DeliverablesList.tsx',
+  DeliverableCard: 'deliverables/DeliverablesList.tsx', OperationLog: 'presenter/OperationLog.tsx', Iceberg: 'viz/Iceberg.tsx', NetworkViz: 'viz/NetworkViz.tsx',
+  LinesViz: 'viz/LinesViz.tsx', BarsViz: 'viz/BarsViz.tsx', ListViz: 'viz/ListViz.tsx', MatrixViz: 'viz/MatrixViz.tsx',
+} as const;
+
 describe('docs do design system', () => {
   it.each(Object.keys(primitives).map(name))('primitive %s tem doc', (n) => expect(docNames.has(n)).toBe(true));
   it.each(Object.keys(LANDING))('padrão %s tem doc', (n) => expect(docNames.has(n)).toBe(true));
+  it.each(Object.entries(WORKSPACE))('workspace %s tem doc com a Fonte certa', (n, src) => {
+    const md = Object.entries(docs).find(([p]) => name(p) === n)?.[1];
+    expect(md, n).toBeDefined();
+    expect(md).toContain(`Fonte: \`src/${src}\``);
+  });
 
   it.each(Object.entries(docs).map(([p, md]) => [name(p), md] as const))('%s segue o formato (Herda de, tabela, Fonte)', (_n, md) => {
     expect(md).toMatch(/^# \w+/);

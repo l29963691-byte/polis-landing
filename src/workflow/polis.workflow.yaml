@@ -12,6 +12,15 @@ pauta:
   paragrafos:
     - { id: p_ementa, rotulo: Ementa, texto: "Dispõe sobre a implementação de medidas para promover a mobilidade urbana sustentável no município." }
     - { id: p_justificativa, rotulo: Justificativa, texto: "A presente proposição visa reduzir as emissões de carbono, melhorar a qualidade do transporte público e incentivar modais sustentáveis, como bicicleta e transporte coletivo." }
+  # Trechos de origem para linked brushing (CLAUDE.md §2.8). `texto` deve existir no parágrafo; sem sobreposição.
+  destaques:
+    - { id: s_mobilidade, paragrafo: p_ementa, texto: "mobilidade urbana sustentável", tipo: extraido }
+    - { id: s_municipio, paragrafo: p_ementa, texto: "município", tipo: extraido }
+    - { id: s_emissoes, paragrafo: p_justificativa, texto: "emissões de carbono", tipo: extraido }
+    - { id: s_transporte, paragrafo: p_justificativa, texto: "qualidade do transporte público", tipo: extraido }
+    - { id: s_modais, paragrafo: p_justificativa, texto: "modais sustentáveis", tipo: extraido }
+    - { id: s_bicicleta, paragrafo: p_justificativa, texto: "bicicleta", tipo: extraido }
+    - { id: s_coletivo, paragrafo: p_justificativa, texto: "transporte coletivo", tipo: extraido }
 estados:
   atividade: [pendente, pronta, executando, concluida, bloqueada, erro]
   fase: [bloqueada, liberada, executando, concluida]

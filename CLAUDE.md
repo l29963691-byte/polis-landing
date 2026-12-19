@@ -326,7 +326,8 @@ Vazio (antes da pauta): grade em skeleton + CTA "Carregar pauta" · Erro de ativ
 | # | Entrega | Estado |
 |---|---|---|
 | 1 | Setup + tokens + primitives + mockups + landing (lorem) | concluída |
-| 2 | Workflow (schema zod, máquina XState, derive) + Workspace POLIS (dashboard) | próxima |
+| 2 | Workflow (schema zod, engine, máquina XState, derive) + Workspace POLIS em `/dashboard` (alias `/app`) | concluída |
+| 3 | TweaksPanel + sync URL · BottomSheet/drawer mobile · viz dedicadas por técnica | próxima |
 
 ### 15.2 Landing (`docs/specs/POLISWEB_GUIDELINES.md`)
 - **Layout = página de referência Muse** (ordem, fundos, alturas): Navbar · Hero (1284px @1440) · Showcase (subtle) · 6 FeatureRows (748px, fundo e lado alternados) · Vídeo · Learn more (4 linhas) · CTA final · Footer em 1 linha. Medidas em tokens `--hero-min-h`, `--feature-row-h`, `--container-site/media`.
@@ -345,6 +346,15 @@ Vazio (antes da pauta): grade em skeleton + CTA "Carregar pauta" · Erro de ativ
 - CSS global fica em `@layer base`; utilitárias Tailwind sempre vencem.
 - `pnpm lint` = ESLint (bloqueia hex/rgb em TS) + `scripts/check-tokens.mjs` (bloqueia hex/rgb em TS e CSS fora dos tokens e qualquer raster).
 - Sem `any`, `@ts-ignore`, TODO/FIXME, `Math.random()`/`Date.now()` no render, requisições externas em runtime.
-- Rotas: `/` landing · `/design-system` catálogo · `/app` workspace (entrega 2).
+- Rotas: `/` landing · `/design-system` catálogo · `/dashboard` (alias `/app`) workspace.
 - Para e2e: `pnpm e2e` faz build + preview na porta 4173. Mate um preview antigo antes (servidor reaproveitado serve build velho).
 - Deploy: Worker `polis-landing` via Workers Builds (`wrangler.jsonc`, assets em `dist/`, SPA). Build `pnpm run build`, deploy `npx wrangler deploy`.
+
+### 15.4 Workspace (`/dashboard`)
+- Regras do workflow só em `src/workflow/engine.ts` (puro, testado). `machine.ts` só orquestra tempo (delay da etapa = `duracao_ms / etapas / speed`) e o modo automático.
+- `STEP` inicia uma etapa; a conclusão vem pelo delay. `RUN_PHASE` para na fronteira da fase. Visão (`SELECT_*`, `VIEW_BACK`, `ADVANCE_PHASE`) nunca altera `feitas`/`entregaveis`.
+- Ação primária única derivada por `primaryAction()`: Carregar pauta → Avançar etapa → Ir para Fase N.
+- Trechos de origem em `pauta.destaques` do YAML (o schema exige texto existente e sem sobreposição). Dados das viz (fictícios) em `src/viz/data.ts`, uma entrada por atividade.
+- Viz medem o contêiner (`useSize`) e usam texto em `--font-label`; layout de nós em 0–100 × 0–60.
+- Parâmetros de demo: `?speed=0.5|1|2|4` · `?falha=<atividade>` (simula erro + retry).
+- Layout: ≥1280 canvas 70% | documento 30% em altura da janela; <1280 documento abaixo (regiões ficariam com ~200px); <768 uma região por vez com chips.

@@ -20,3 +20,4 @@ export * from './SegmentedControl';
 export * from './Skeleton';
 export * from './StatusPill';
 export * from './Text';
+export * from './EvidenceTag';

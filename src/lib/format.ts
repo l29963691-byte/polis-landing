@@ -34,3 +34,15 @@ export function formatAmount(n: number, symbol?: string): string {
   const base = Math.abs(n) >= 1e6 ? formatCompact(n) : new Intl.NumberFormat('en-US', { maximumFractionDigits: 4 }).format(n);
   return symbol ? `${base} ${symbol}` : base;
 }
+
+/** "PL-123-2025" → "PL 123/2025". Outros formatos passam intactos. */
+export function formatPautaId(id: string): string {
+  const m = /^([A-Z]+)-(\d+)-(\d{4})$/.exec(id);
+  return m ? `${m[1]} ${m[2]}/${m[3]}` : id;
+}
+
+/** "2025-04-14" → "14/04/2025". */
+export function formatDateBr(iso: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : iso;
+}
