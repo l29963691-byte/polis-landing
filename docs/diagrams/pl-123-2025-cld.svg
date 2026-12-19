@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="880" viewBox="0 0 1640 880"><defs>
+<linearGradient id="gn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FAFAFA"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F6FCC"/><stop offset="1" stop-color="#005AC0"/></linearGradient>
+<linearGradient id="gc" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1640" y2="880"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FCFCFC"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7F7F7"/></linearGradient>
+<filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer><feFlood flood-color="#111112"/><feComposite operator="in" in2="SourceGraphic"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1640" height="880" fill="#FFFFFF"/>
+<text x="40" y="52" font-family="Inter" font-weight="500" font-size="15" fill="#6B6F73" letter-spacing="1.2">POLIS / PL 123/2025 / FASE 02</text>
+<text x="40" y="92" font-family="Inter" font-weight="600" font-size="30" fill="#111112">Mobilidade sustentável em Santos</text>
+<g filter="url(#sh)">
+<path d="M380 200 L535 200" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M785 200 L935 200" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M1060 232 L1060 428" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M930 460 L775 460" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M545 460 L390 460" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M260 428 L260 232" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M140 200 L70 200 L70 720 L140 720" fill="none" stroke="#DADADB" stroke-width="43" stroke-linejoin="round" stroke-linecap="butt"/>
+</g>
+<path d="M380 200 L535 200" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M785 200 L935 200" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M1060 232 L1060 428" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M930 460 L775 460" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M545 460 L390 460" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M260 428 L260 232" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M140 200 L70 200 L70 720 L140 720" fill="none" stroke="url(#gc)" stroke-width="40" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M416.6 200.0 L442.6 200.0 M434.7 204.2 L442.6 200.0 L434.7 195.8" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="494.7" cy="200.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="494.7" y="201.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">+</text>
+<path d="M820.0 200.0 L846.0 200.0 M838.1 204.2 L846.0 200.0 L838.1 195.8" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="896.0" cy="200.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="896.0" y="201.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">+</text>
+<path d="M1060.0 281.7 L1060.0 307.7 M1055.8 299.8 L1060.0 307.7 L1064.2 299.8" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1060.0" cy="377.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="1060.0" y="379.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">−</text>
+<path d="M893.4 460.0 L867.4 460.0 M875.3 455.8 L867.4 460.0 L875.3 464.2" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="815.3" cy="460.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="815.3" y="461.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">+</text>
+<path d="M508.4 460.0 L482.4 460.0 M490.3 455.8 L482.4 460.0 L490.3 464.2" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="430.3" cy="460.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="430.3" y="461.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">+</text>
+<path d="M260.0 378.3 L260.0 352.3 M264.2 360.2 L260.0 352.3 L255.8 360.2" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260.0" cy="283.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="260.0" y="285.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">−</text>
+<path d="M70.0 447.0 L70.0 473.0 M65.8 465.1 L70.0 473.0 L74.2 465.1" fill="none" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="84.0" cy="720.0" r="12" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="84.0" y="721.0" font-family="Inter" font-weight="700" font-size="16" fill="#111112" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="140.0" y="168.0" width="240" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="260" y="201" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Frota de carros</text>
+<rect x="535.0" y="168.0" width="250" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="660" y="201" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Congestionamento</text>
+<rect x="935.0" y="168.0" width="250" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1060" y="201" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Tempo de viagem</text>
+<rect x="930.0" y="428.0" width="260" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="1060" y="461" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Atratividade do TP</text>
+<rect x="545.0" y="428.0" width="230" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="660" y="461" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Demanda do TP</text>
+<rect x="130.0" y="428.0" width="260" height="64" rx="22" fill="url(#gn)" stroke="#DADADB" stroke-width="1.5" filter="url(#sh)"/>
+<text x="260" y="461" font-family="Inter" font-weight="600" font-size="20" fill="#111112" text-anchor="middle" dominant-baseline="central">Investimento no TP</text>
+<rect x="140.0" y="688.0" width="240" height="64" rx="22" fill="url(#go)" filter="url(#sh)"/>
+<text x="260" y="721" font-family="Inter" font-weight="600" font-size="20" fill="#FCFCFC" text-anchor="middle" dominant-baseline="central">Emissões de CO₂</text>
+<rect x="634" y="314" width="52" height="32" rx="16" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/>
+<text x="660" y="331" font-family="Inter" font-weight="700" font-size="16" fill="#005AC0" text-anchor="middle" dominant-baseline="central">R2</text>
+<rect x="60" y="826" width="44" height="28" rx="14" fill="#FFFFFF" stroke="#DADADB" stroke-width="1.5"/><text x="82" y="841" font-family="Inter" font-weight="700" font-size="14" fill="#005AC0" text-anchor="middle" dominant-baseline="central">R2</text>
+<text x="114" y="841" font-family="Inter" font-size="15" fill="#3D4A40" dominant-baseline="central">Círculo virtuoso do transporte público</text>
+<text x="1580" y="841" font-family="Inter" font-size="15" fill="#5F6368" text-anchor="end" dominant-baseline="central">+ mesmo sentido    − sentido oposto</text>
+</svg>

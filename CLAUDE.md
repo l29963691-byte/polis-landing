@@ -5,6 +5,13 @@
 - Todo componente novo herda o **DNA Muse** (seção 4.5). Se um componente não existe, estenda a família; não invente um estilo.
 - Valores têm nível de confiança: `observado` > `derivado` > `proposto`. Não promover `proposto` a `observado` sem conferir no site.
 
+## 0.1 Diagramas = skill `cld-fluxo-integro` (sempre)
+- Todo diagrama sistêmico (CLD, system map, estoques e fluxos, grafo, mapa de atores) usa a skill `.claude/skills/cld-fluxo-integro`, paleta **`branco`**.
+- Fundo branco **e fluxo majoritariamente branco** (faixas, anéis e nós brancos com contorno hairline + sombra suave). Cor só como acento: nó de resultado (azul Muse), selos de laço, brushing.
+- No app: `src/viz/NetworkViz.tsx` + `src/viz/route.ts` (ligações ortogonais). `tests/unit/viz-fluxo-integro.test.ts` aplica o validador da skill (sem nó sobreposto, sem ligação atravessando nó, ≤1 nó de resultado).
+- Fora do app (docs, apresentações): JSON em `docs/diagrams/*.json` → `python3 .claude/skills/cld-fluxo-integro/scripts/render_cld.py <json> <png>` (requer `rsvg-convert` e a fonte Inter).
+- Mermaid não substitui a skill para diagramas sistêmicos.
+
 ## 1. Missão
 
 Apresentação interativa que **é** a aplicação: uma pauta legislativa (PL 123/2025, Câmara Municipal de Santos) entra no sistema e passa por 6 fases: Systems Thinking → System Modeling → System Dynamics → POLIS Agent Engine → POLIS Application → Plenary Experience. A demonstração mostra técnicas, operações dos agentes e resultados de cada etapa, com acúmulo de conhecimento.

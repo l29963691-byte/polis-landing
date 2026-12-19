@@ -1,0 +1,434 @@
+{
+ "width": 1640,
+ "height": 1110,
+ "palette": "branco",
+ "eyebrow": "POLIS / SISTEMAS / V1",
+ "title": "Resíduo plástico nos oceanos",
+ "nodes": [
+  {
+   "id": "CONS",
+   "label": "Consciência ambiental",
+   "x": 260,
+   "y": 200,
+   "w": 270
+  },
+  {
+   "id": "COMP",
+   "label": "Comportamento de uso",
+   "x": 260,
+   "y": 460,
+   "w": 270
+  },
+  {
+   "id": "CONSU",
+   "label": "Consumo",
+   "x": 660,
+   "y": 200,
+   "w": 200
+  },
+  {
+   "id": "PROD",
+   "label": "Produção total",
+   "x": 660,
+   "y": 460,
+   "w": 220
+  },
+  {
+   "id": "NOVA",
+   "label": "Nova produção",
+   "x": 660,
+   "y": 720,
+   "w": 220
+  },
+  {
+   "id": "RES",
+   "label": "Resíduo gerado",
+   "x": 940,
+   "y": 460,
+   "w": 220
+  },
+  {
+   "id": "DEC",
+   "label": "Decomposição natural",
+   "x": 1300,
+   "y": 200,
+   "w": 270
+  },
+  {
+   "id": "OCE",
+   "label": "Plástico nos oceanos",
+   "x": 1300,
+   "y": 460,
+   "w": 270,
+   "kind": "outcome"
+  },
+  {
+   "id": "NREC",
+   "label": "Não reciclado",
+   "x": 1190,
+   "y": 720,
+   "w": 200
+  },
+  {
+   "id": "REC",
+   "label": "Reciclado",
+   "x": 1410,
+   "y": 720,
+   "w": 190
+  }
+ ],
+ "links": [
+  {
+   "from": "COMP",
+   "to": "CONSU",
+   "points": [
+    [
+     390,
+     460
+    ],
+    [
+     460,
+     460
+    ],
+    [
+     460,
+     200
+    ],
+    [
+     560,
+     200
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 1
+  },
+  {
+   "from": "CONS",
+   "to": "NOVA",
+   "points": [
+    [
+     130,
+     200
+    ],
+    [
+     60,
+     200
+    ],
+    [
+     60,
+     720
+    ],
+    [
+     550,
+     720
+    ]
+   ],
+   "sign": "-",
+   "arrow_seg": 1
+  },
+  {
+   "from": "CONSU",
+   "to": "RES",
+   "points": [
+    [
+     760,
+     200
+    ],
+    [
+     940,
+     200
+    ],
+    [
+     940,
+     428
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "DEC",
+   "to": "RES",
+   "points": [
+    [
+     1165,
+     200
+    ],
+    [
+     940,
+     200
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "RES",
+   "to": "OCE",
+   "points": [
+    [
+     1050,
+     460
+    ],
+    [
+     1165,
+     460
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "NREC",
+   "to": "OCE",
+   "points": [
+    [
+     1095,
+     688
+    ],
+    [
+     1095,
+     470
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "DEC",
+   "to": "OCE",
+   "points": [
+    [
+     1300,
+     232
+    ],
+    [
+     1300,
+     428
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "REC",
+   "to": "DEC",
+   "points": [
+    [
+     1505,
+     720
+    ],
+    [
+     1575,
+     720
+    ],
+    [
+     1575,
+     200
+    ],
+    [
+     1435,
+     200
+    ]
+   ],
+   "sign": "-",
+   "arrow_seg": 1
+  },
+  {
+   "from": "REC",
+   "to": "OCE",
+   "points": [
+    [
+     1575,
+     460
+    ],
+    [
+     1435,
+     460
+    ]
+   ],
+   "sign": "-",
+   "arrow_seg": 0
+  },
+  {
+   "from": "NREC",
+   "to": "NOVA",
+   "points": [
+    [
+     1090,
+     735
+    ],
+    [
+     770,
+     735
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 0
+  },
+  {
+   "from": "NOVA",
+   "to": "REC",
+   "points": [
+    [
+     600,
+     752
+    ],
+    [
+     600,
+     1000
+    ],
+    [
+     1497,
+     1000
+    ],
+    [
+     1497,
+     752
+    ]
+   ],
+   "sign": "+",
+   "arrow_seg": 1
+  },
+  {
+   "from": "REC",
+   "to": "NOVA",
+   "points": [
+    [
+     1450,
+     752
+    ],
+    [
+     1450,
+     920
+    ],
+    [
+     720,
+     920
+    ],
+    [
+     720,
+     752
+    ]
+   ],
+   "sign": "-",
+   "arrow_seg": 1
+  }
+ ],
+ "rings": [
+  {
+   "loop": "B1",
+   "cx": 260,
+   "cy": 330,
+   "r": 130,
+   "arrows": [
+    {
+     "angle": 0,
+     "dir": "ccw",
+     "sign": "-"
+    },
+    {
+     "angle": 180,
+     "dir": "ccw",
+     "sign": "-"
+    }
+   ]
+  },
+  {
+   "loop": "R1",
+   "cx": 660,
+   "cy": 330,
+   "r": 130,
+   "arrows": [
+    {
+     "angle": 0,
+     "dir": "cw",
+     "sign": "+"
+    },
+    {
+     "angle": 180,
+     "dir": "cw",
+     "sign": "+"
+    }
+   ]
+  },
+  {
+   "loop": "B2",
+   "cx": 660,
+   "cy": 590,
+   "r": 130,
+   "arrows": [
+    {
+     "angle": 0,
+     "dir": "ccw",
+     "sign": "-"
+    },
+    {
+     "angle": 180,
+     "dir": "ccw",
+     "sign": "+"
+    }
+   ]
+  },
+  {
+   "loop": "B3",
+   "cx": 1300,
+   "cy": 720,
+   "r": 110,
+   "arrows": [
+    {
+     "angle": 270,
+     "dir": "cw",
+     "sign": "-"
+    },
+    {
+     "angle": 90,
+     "dir": "cw",
+     "sign": "-"
+    }
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "id": "R1",
+   "name": "Produção e consumo",
+   "badge": [
+    660,
+    330
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Consciência",
+   "badge": [
+    260,
+    330
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Nova produção",
+   "badge": [
+    660,
+    590
+   ]
+  },
+  {
+   "id": "B3",
+   "name": "Reciclagem",
+   "badge": [
+    1300,
+    786
+   ]
+  },
+  {
+   "id": "B4",
+   "name": "Reaproveitamento",
+   "badge": [
+    1060,
+    960
+   ]
+  }
+ ]
+}

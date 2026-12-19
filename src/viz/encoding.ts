@@ -1,14 +1,6 @@
 import type { EvidenceKind } from '@/workflow/schema';
 
 /** Codificação semântica (CLAUDE.md §4.3): forma + preenchimento; a cor nunca é a única pista. */
-export const KIND_SVG: Record<EvidenceKind | 'neutro', { fill: string; stroke: string; dash?: string; text: string }> = {
-  extraido: { fill: 'var(--viz-1)', stroke: 'var(--viz-1)', text: 'var(--color-on-action)' },
-  inferido: { fill: 'var(--color-surface)', stroke: 'var(--viz-2)', dash: '4 3', text: 'var(--color-text)' },
-  simulado: { fill: 'var(--viz-4)', stroke: 'var(--viz-3)', dash: '1 2', text: 'var(--color-text)' },
-  validado: { fill: 'var(--viz-ink)', stroke: 'var(--viz-ink)', text: 'var(--color-bg)' },
-  neutro: { fill: 'var(--color-surface)', stroke: 'var(--color-border-strong)', text: 'var(--color-text)' },
-};
-
 /** Classes Tailwind equivalentes para barras e células HTML. */
 export const KIND_CLASS: Record<EvidenceKind | 'neutro', string> = {
   extraido: 'bg-viz-1',
@@ -30,7 +22,7 @@ export const SERIES_STYLE = {
 } as const;
 
 /**
- * Geometria das viz SVG. As posições dos dados são normalizadas (0–100 × 0–60) e
- * mapeadas para o tamanho medido do contêiner; o texto usa sempre --font-label.
+ * Geometria das viz SVG (estilo Fluxo Íntegro, proporções da skill: faixa = 0,625 × nó, anel = 1 × nó).
+ * Posições normalizadas (0–100 × 0–60) mapeadas para o contêiner medido; texto em --font-label.
  */
-export const VB = { w: 100, h: 60, nodeH: 24, charW: 6.2, padX: 8, maxNodeW: 132, stroke: 1.5, margin: { l: 28, r: 8, t: 8, b: 20 } } as const;
+export const VB = { w: 100, h: 60, nodeH: 26, band: 16, ring: 26, charW: 6, padX: 9, margin: { l: 28, r: 8, t: 8, b: 20 } } as const;

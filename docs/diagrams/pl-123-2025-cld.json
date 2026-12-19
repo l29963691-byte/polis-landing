@@ -1,0 +1,25 @@
+{
+  "width": 1640, "height": 880, "palette": "branco",
+  "eyebrow": "POLIS / PL 123/2025 / FASE 02",
+  "title": "Mobilidade sustentável em Santos",
+  "nodes": [
+    {"id": "car", "label": "Frota de carros", "x": 260, "y": 200, "w": 240},
+    {"id": "con", "label": "Congestionamento", "x": 660, "y": 200, "w": 250},
+    {"id": "tmp", "label": "Tempo de viagem", "x": 1060, "y": 200, "w": 250},
+    {"id": "atr", "label": "Atratividade do TP", "x": 1060, "y": 460, "w": 260},
+    {"id": "dem", "label": "Demanda do TP", "x": 660, "y": 460, "w": 230},
+    {"id": "inv", "label": "Investimento no TP", "x": 260, "y": 460, "w": 260},
+    {"id": "emi", "label": "Emissões de CO₂", "x": 260, "y": 720, "w": 240, "kind": "outcome"}
+  ],
+  "links": [
+    {"from": "car", "to": "con", "points": [[380, 200], [535, 200]], "sign": "+", "arrow_seg": 0},
+    {"from": "con", "to": "tmp", "points": [[785, 200], [935, 200]], "sign": "+", "arrow_seg": 0},
+    {"from": "tmp", "to": "atr", "points": [[1060, 232], [1060, 428]], "sign": "-", "arrow_seg": 0},
+    {"from": "atr", "to": "dem", "points": [[930, 460], [775, 460]], "sign": "+", "arrow_seg": 0},
+    {"from": "dem", "to": "inv", "points": [[545, 460], [390, 460]], "sign": "+", "arrow_seg": 0},
+    {"from": "inv", "to": "car", "points": [[260, 428], [260, 232]], "sign": "-", "arrow_seg": 0},
+    {"from": "car", "to": "emi", "points": [[140, 200], [70, 200], [70, 720], [140, 720]], "sign": "+", "arrow_seg": 1}
+  ],
+  "rings": [],
+  "loops": [{"id": "R2", "name": "Círculo virtuoso do transporte público", "badge": [660, 330]}]
+}
