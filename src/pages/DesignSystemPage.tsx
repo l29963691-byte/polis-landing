@@ -6,6 +6,11 @@ import {
 } from '@/design-system/primitives';
 
 import { FEATURE_SCENES, FEATURE_SCENE_NAMES, G, MockupStage, VideoPlayerMock } from '@/landing/mockups';
+import { Iceberg } from '@/viz/Iceberg';
+import { VIZ, type VizSpec } from '@/viz/data';
+
+const ICEBERG_SPEC = VIZ['p01.iceberg'] as Extract<VizSpec, { kind: 'iceberg' }>;
+
 
 const docs = import.meta.glob('../design-system/docs/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -124,6 +129,19 @@ export default function DesignSystemPage() {
               <VideoPlayerMock />
               <figcaption className="mt-4 text-label text-muted"><code>VideoPlayerMock</code> · VideoCard</figcaption>
             </figure>
+          </div>
+        </Block>
+
+        <Block title="Iceberg adaptativo (mini · side · full)">
+          <div className="flex flex-wrap items-start gap-6">
+            {([[220, 180], [320, 220], [520, 280]] as const).map(([w, h]) => (
+              <figure key={w} id={`iceberg-${w}`} className="rounded-panel bg-surface p-4 ring-1 ring-line" style={{ width: w + 32 }}>
+                <div style={{ height: h }}>
+                  <Iceberg spec={ICEBERG_SPEC} fraction={1} label={`Iceberg ${w}px`} />
+                </div>
+                <figcaption className="mt-3 text-label text-muted">{`${w}×${h}px`}</figcaption>
+              </figure>
+            ))}
           </div>
         </Block>
 
